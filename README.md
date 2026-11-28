@@ -9,7 +9,3 @@ Lightweight Windows app to download **video, music and thumbnails** from YouTube
 - ✂️ Download only a fragment of a video · Скачивание только фрагмента видео
 - 🎵 MP3 / M4A with cover and tags · MP3 / M4A с обложкой и тегами
 - 🖼 Thumbnails in max quality · Обложки в максимальном качестве
-- 🌍 English, Русский, Español, Deutsch, Português
-- 🔄 Updates itself · Обновляется сама
-
-This repository contains only installers. · Здесь только установщики.
